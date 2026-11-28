@@ -1,0 +1,4 @@
+/* Used when printing */
+.nav,.top,form,.filters,.btns,.hero-art{display:none!important}
+body{background:#fff;color:#000}
+.section{padding:20px 0}
